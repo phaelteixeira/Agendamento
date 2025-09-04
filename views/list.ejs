@@ -1,0 +1,14 @@
+<h3>Consultas: </h3>
+<hr>
+    <form action="/searchresult" method="get">
+        <input type="search" name="search" id="search" placeholder="Digite o email ou CPF do cliente..." style="width: 30%;">
+        <button>Pesquisar</button>
+    </form>
+<hr>
+<% appo.forEach(appos => { %>
+    <h1>Consulta: <%= appos.description %> </h1>
+    <h4>Paciente: <%= appos.name %> </h4>
+    <h4>Email: <%= appos.email %> </h4>
+    <h4>CPF: <%= appos.cpf %> </h4>
+    <hr>
+<% }) %>
